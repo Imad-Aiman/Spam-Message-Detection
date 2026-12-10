@@ -106,6 +106,7 @@ The notebook requires the dataset file separately.
 
 Author
 Imad Aiman
+
 GitHub: Imad-Aiman
 
 If you find this project useful, feel free to explore the notebook, try your own SMS examples, and suggest improvements.
