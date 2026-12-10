@@ -104,6 +104,9 @@ The current notebook uses word-count features and does not include a dedicated t
 The model returns a class label; the notebook does not currently display prediction confidence.
 The notebook requires the dataset file separately.
 
+Author
+Imad Aiman
+GitHub: Imad-Aiman
 If you find this project useful, feel free to explore the notebook, try your own SMS examples, and suggest improvements.
 
 
