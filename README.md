@@ -50,8 +50,8 @@ Predict a message: Transform a user-entered message with the same fitted vectori
 Evaluate: Calculate test accuracy with clf.score(X_test, Y_test).
 Installation and Setup
 1. Clone the repository
-git clone https://github.com/Imad-Aiman/Codsoft_ML.git
-cd Codsoft_ML
+git clone https://github.com/Imad-Aiman/Spam-Message-Detection
+cd SPAMSMSDETECTION
 2. Install the dependencies
 pip install pandas numpy scikit-learn matplotlib jupyter
 3. Add the dataset
